@@ -1,0 +1,1 @@
+Upload MMG_v0_50.html to the military-medic-guide repository root, then mmg-release.json. For later releases upload the new versioned HTML first, then update the manifest version and file. Keep old HTML files available. No automatic installation or background checks while closed. Check on launch and manually. Test on GitHub Pages before clinical use.
